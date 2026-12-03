@@ -37,7 +37,8 @@ system requirements.
 /usr/local/bin/openldap_opencensus_stats /etc/openldap-opencensus-stats.yml
 ```
 
-A sample systemd service definition is provided in the `redhat` directory.
+Sample systemd service and socket units are provided in the `linux` directory,
+and a sample rc.d script in the `freebsd` directory.
 
 ## General Configuration
 ### ldapServers
